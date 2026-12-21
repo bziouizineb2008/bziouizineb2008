@@ -12,7 +12,9 @@ My background also includes blockchain infrastructure work across the webzcraft 
 I hold a Bachelor of Science in Computer Science from the University of Mohammed 5 and a certificat from FreeCodeAcademy , and I am particularly interested in roles and opportunities that value ownership, adaptability, and end to end execution.
 
 
+
 Key Responsibilities & Achievements:
+
 ° Developed responsive web applications using React.js, HTML5, CSS3, and JavaScript ES6+
 
 ° Built reusable components and front-end libraries for future use
