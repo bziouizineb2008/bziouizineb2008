@@ -1,14 +1,23 @@
 
 # Hi, Zineb-Bzioui ! 
-# 💫 About Me:
-<br>° Junior Front-End Developer with 3 years of experience building websites, fixing bugs, improving code. specialized in building multiple platforms and internal frameworks. Expert in React, JavaScript, HTML, CSS, and responsive design. Key Achievement: Led the redesign of the company’s flagship mobile app.<br>
-# What i'm looking for:
-<br>° I'm looking for a job
-° I'm looking to collaborate on company
-° Ask me about Technology and Development
-° How to reach me: (zineb.bzioui01@gmail.com)
-° Pronouns: she/her
-° Fun fact: i love chess<br>
+# 💫 About Me:  
+
+Experienced Frontend Web Developer specializing in creating responsive, user-friendly, and high-performance web applications. Passionate about clean code, modern UI/UX trends, and delivering exceptional user experiences, over 4 years of experience building websites that solves real business and operational problems.
+At WebzCraft, i go into the business, find the operational or revenue problem, then build the software system that fixes it.
+I have worked across product discovery, development, deployment, analytics, delivering solutions such astearsdown , ledgerly , sillpoint and tools for clients across multiple markets. My stack includes React.js, HTML5, CSS3, and JavaScript ES6+, TailwindCss.
+My background also includes blockchain infrastructure work across the webzcraft , as well as a web developer at the innovation company. This mix of technical execution, research, and business exposure shapes how I approach building products.
+I hold a Bachelor of Science in Computer Science from the University of Mohammed 5 and a certificat from FreeCodeAcademy , and I am particularly interested in roles and opportunities that value ownership, adaptability, and end to end execution.
+
+
+Key Responsibilities & Achievements:
+Developed responsive web applications using React.js, HTML5, CSS3, and JavaScript ES6+
+Built reusable components and front-end libraries for future use
+Improved website performance by optimizing code and assets, reducing load time by 40%
+Collaborated with UX/UI designers to transform mockups into functional web pages
+Implemented mobile-first responsive designs that work seamlessly across all devices
+Integrated with REST APIs and back-end services for dynamic content
+Enhanced user experience through interactive features and animations using CSS3 and JavaScript
+Maintained cross-browser compatibility and followed web accessibility standards
 
 
 # 💻 Tech Stack:
