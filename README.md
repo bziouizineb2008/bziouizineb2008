@@ -10,14 +10,14 @@ I hold a Bachelor of Science in Computer Science from the University of Mohammed
 
 
 Key Responsibilities & Achievements:
-Developed responsive web applications using React.js, HTML5, CSS3, and JavaScript ES6+
-Built reusable components and front-end libraries for future use
-Improved website performance by optimizing code and assets, reducing load time by 40%
-Collaborated with UX/UI designers to transform mockups into functional web pages
-Implemented mobile-first responsive designs that work seamlessly across all devices
-Integrated with REST APIs and back-end services for dynamic content
-Enhanced user experience through interactive features and animations using CSS3 and JavaScript
-Maintained cross-browser compatibility and followed web accessibility standards
+° Developed responsive web applications using React.js, HTML5, CSS3, and JavaScript ES6+
+° Built reusable components and front-end libraries for future use
+° Improved website performance by optimizing code and assets, reducing load time by 40%
+° Collaborated with UX/UI designers to transform mockups into functional web pages
+° Implemented mobile-first responsive designs that work seamlessly across all devices
+° Integrated with REST APIs and back-end services for dynamic content
+° Enhanced user experience through interactive features and animations using CSS3 and JavaScript
+° Maintained cross-browser compatibility and followed web accessibility standards
 
 
 # 💻 Tech Stack:
